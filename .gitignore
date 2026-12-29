@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+data/raw/*.csv
+# Jika ukuran ecommerce.db > 50 MB, aktifkan baris di bawah:
+# data/processed/*.db
