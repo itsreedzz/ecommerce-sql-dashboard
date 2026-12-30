@@ -875,6 +875,7 @@ with tab_prod:
                     "avg_review_score": ":.2f",
                 },
                 size_max=40,
+                labels={"avg_review_score": "Avg Score"},
             )
             style_fig(
                 fig_s,
